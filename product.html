@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product | Facility Insight Checklists</title>
+  <meta name="description" content="Buy school facility maintenance checklist templates." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Facility Insight</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="product.html" class="active">Product</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container product-layout">
+      <article class="card product-card">
+        <p class="eyebrow">One-Time Purchase</p>
+        <h1>School Facility Maintenance Checklist Pack</h1>
+        <p class="lead">A complete set of maintenance checklists to help your school manage routine inspections and preventive maintenance.</p>
+
+        <ul class="product-list">
+          <li>30+ editable checklist pages</li>
+          <li>Coverage for classrooms, hallways, plumbing, and safety systems</li>
+          <li>Works in Google Docs, Word, and printable PDF format</li>
+          <li>Quick-start instructions included</li>
+        </ul>
+
+        <p class="price">$29</p>
+        <button class="btn btn-primary" id="buyButton" type="button">Buy Now (Placeholder)</button>
+        <p class="note">This is a placeholder button. Connect it later to Gumroad, Stripe Payment Link, or PayPal.</p>
+      </article>
+
+      <aside class="card">
+        <h2>How teams use this</h2>
+        <ol>
+          <li>Download the checklist pack after purchase.</li>
+          <li>Assign sections to the right staff members.</li>
+          <li>Run daily/weekly checks and track completion.</li>
+          <li>Update items each term based on your building needs.</li>
+        </ol>
+      </aside>
+    </div>
+
+    <div class="container generator-wrap">
+      <section class="card generator-card">
+        <h2>Checklist Generator Tool</h2>
+        <p class="note">Enter your school details and instantly generate a printable PDF checklist.</p>
+
+        <form id="generatorForm" class="generator-form">
+          <label for="schoolType">School Type</label>
+          <select id="schoolType" required>
+            <option value="">Select school type</option>
+            <option value="Elementary School">Elementary School</option>
+            <option value="Middle School">Middle School</option>
+            <option value="High School">High School</option>
+            <option value="K-12 Campus">K-12 Campus</option>
+          </select>
+
+          <label for="cleaningFrequency">Cleaning Frequency</label>
+          <select id="cleaningFrequency" required>
+            <option value="">Select cleaning frequency</option>
+            <option value="Daily">Daily</option>
+            <option value="Twice Daily">Twice Daily</option>
+            <option value="Weekly">Weekly</option>
+          </select>
+
+          <label for="staffingLevel">Staffing Level</label>
+          <select id="staffingLevel" required>
+            <option value="">Select staffing level</option>
+            <option value="Lean Team">Lean Team</option>
+            <option value="Standard Team">Standard Team</option>
+            <option value="Large Team">Large Team</option>
+          </select>
+
+          <button class="btn btn-primary" type="submit">Generate Printable PDF</button>
+        </form>
+
+        <p id="generatorStatus" class="note" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Facility Insight</p>
+      <a href="index.html">Back to Home</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
