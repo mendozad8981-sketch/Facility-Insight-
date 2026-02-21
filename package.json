@@ -1,0 +1,17 @@
+{
+  "name": "facility-insight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site + Gumroad webhook email delivery for checklist PDFs",
+  "main": "server/gumroad-webhook-server.js",
+  "scripts": {
+    "start:webhook": "node server/gumroad-webhook-server.js",
+    "check:server": "node --check server/gumroad-webhook-server.js",
+    "check:frontend": "node --check script.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemailer": "^6.10.0",
+    "pdfkit": "^0.17.1"
+  }
+}
